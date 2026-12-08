@@ -2,7 +2,11 @@
 <module type="JAVA_MODULE" version="4">
   <component name="NewModuleRootManager" inherit-compiler-output="true">
     <exclude-output />
-    <content url="file://$MODULE_DIR$" />
+    <content url="file:///Users/kaibankhundi/Documents/GitHub/OOP2026-Lesson3-692110194">
+      <sourceFolder url="file:///Users/kaibankhundi/Documents/GitHub/OOP2026-Lesson3-692110194/src" isTestSource="false" />
+      <sourceFolder url="file:///Users/kaibankhundi/Documents/GitHub/OOP2026-Lesson3-692110194/tests" isTestSource="true" />
+      <excludeFolder url="file:///Users/kaibankhundi/Documents/GitHub/OOP2026-Lesson3-692110194/out" />
+    </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
